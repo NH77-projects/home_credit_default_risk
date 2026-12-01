@@ -2,7 +2,38 @@
 -- 4. History Analysis
 -- ===========================================================
 
+/* Key Findings:
 
+1. Previous Application Outcomes
+	- More than half of previous applications were approved
+	- Around 19% were canceled, while 17% refused
+	- Majority of previous applications were either Cash Loans or Consumer Loans.
+
+2. Previous Credit Rejection
+   - Borrowers with at least one previously refused
+     application exhibited a higher default rate (10.32%)
+     compared to borrowers without previous refusals (7.07%).
+   - Borrowers without previous applications had the
+     lowest default rate (5.96%).
+
+3. Requested VS. Granted Credit
+   - Approximately 39% of previous applications received
+     the full requested amount, another 39% received
+     a higher amount, and 21% received less.
+   - At borrower level, those who received more credit
+     than requested exhibited a higher default rate (8.83%),
+     compared to those who received less (6.71%).
+
+4. Down Payment Behavior
+   - Borrowers with no down payment information exhibited
+     the highest default rate (9.26%).
+   - Borrowers with higher average down payment rates
+     showed considerably lower default risk (5.95%).
+   - This relationship remained consistent across different
+     credit amount and income groups, suggesting that
+     down payment behavior provides additional insight
+     into borrower credit risk.
+*/
 
 
 SELECT "NAME_CONTRACT_TYPE", COUNT(*), ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER(), 2) AS share
