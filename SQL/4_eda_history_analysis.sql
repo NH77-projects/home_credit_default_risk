@@ -16,7 +16,7 @@
    - Borrowers without previous applications had the
      lowest default rate (5.96%).
 
-3. Requested VS. Granted Credit
+3. Requested VS Granted Credit
    - Approximately 39% of previous applications received
      the full requested amount, another 39% received
      a higher amount, and 21% received less.
