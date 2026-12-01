@@ -19,7 +19,7 @@ The analysis not only focuses on individual borrower characteristics but also on
 
 The dataset contains information regarding loan applicants, their current loan applications, and their previous financial activity.
 
-#### The main target variable are:
+#### The main target variables are:
 - TARGET - where it shows whether a borrower had difficulties with payment (1) or did not (0).
 - SK_ID_CURR - Unique ID for each current loan applicant.
   
@@ -143,20 +143,20 @@ The analysis focuses on:
 Historical application records are aggregated at borrower level when necessary before being joined to the main application dataset. This helps avoid counting borrowers multiple times when calculating default rates.
 
 #### KEY FINDINGS: 
-I. Previous application outcomes
+##### I. Previous application outcomes
 - More than half of previous applications were approved.
 - Around 18% canceled, while 17% refused.
 - Majority of application were either Cash Loans(45%) or Consumer Loans(44%)
 
-II. Previous credit refusals
+##### II. Previous credit refusals
 - Borrowers with at least one previously refused application had a default rate of 10.32%, compared with 7.07% among borrowers without previous refusals.
 - Borrowers without previous applications had the lowest observed default rate at 5.96%.This suggests that previous credit rejection history may provide additional information about borrower risk.
 
-III. Requested versus granted credit
+##### III. Requested versus granted credit
 - Approximately 39% of previous applications received the full requested amount, 39% received a higher amount, and 21% received a lower amount.
 - At borrower level, borrowers whose total granted credit exceeded their total requested amount had a default rate of 8.83%, compared with 6.71% among borrowers whose total granted credit was lower.
 
-IV. Down payment behavior
+##### IV. Down payment behavior
 - Borrowers with no down payment information had a default rate of 9.26%, while borrowers with higher average down payment rates had a default rate of 5.95%.
 - The relationship between higher average down payments and lower default rates remained visible across different credit amount and income groups.
 - This suggests that down payment behavior may provide additional insight into borrower financial capacity and credit risk.
