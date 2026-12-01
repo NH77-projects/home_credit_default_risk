@@ -102,13 +102,13 @@ The analysis also includes comparisons across:
 Rather than relying exclusively on overall averages, borrowers are divided into groups to examine differences in default rates.For selected financial variables, quintiles are used to compare the lowest 20% through the highest 20% of borrowers.
 
 #### KEY FINDINGS: 
-I. Individual values' association with default risk includes:
+##### I. Individual values' association with default risk includes:
 - STRONG association: Occupation Type, Education, Employment Duration
 - Moderate association: Gender, Income Type, Region Rating
 - Weak association: Car Ownership, Real Estate Ownership, Count of Children, Count of Family Members, Suite Type, Income Amount
 - Weak standalone association (recommended for multivariable analysis): Credit Amount, Annuity Amount, Goods Price
 
-II. Multi-variable analysis:
+##### II. Multi-variable analysis:
 - Across all multivariable analyses, borrowers in the highest income quintile consistently
 exhibit the lowest default rates, even when associated with larger loans, higher annuity payments,
 or more expensive financed goods.
@@ -230,7 +230,7 @@ Further development of the project can include:
 - Developing interactive Power BI reports to communicate the findings.
 - Exploring more advanced analytical methods and borrower-level risk indicators.
 
-## Conclusion:
+## Conclusion
 
 This project demonstrates the use of PostgreSQL to transform raw relational data into structured analytical outputs and investigate patterns associated with loan default.
 
